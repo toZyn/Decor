@@ -1,0 +1,15 @@
+{
+  "name": "Decor",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "groq-sdk": "^1.4.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
