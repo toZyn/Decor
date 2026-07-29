@@ -1,21 +1,21 @@
 # Decor - Malicious Content Detector
- 
-Servicio Express.js mínimo para clasificar texto o imágenes con Groq.
 
-## Instalación
+Minimal Express.js service for classifying text or images with Groq.
+
+## Installation
 
 ```bash
 npm install
 ```
 
-## Variables de entorno
+## Environment Variables
 
 ```bash
-GROQ_API_KEY=tu_api_key
+GROQ_API_KEY=your_api_key
 PORT=3000
 ```
 
-## Arranque
+## Start
 
 ```bash
 npm run dev
@@ -25,30 +25,30 @@ npm run dev
 
 `POST /detect`
 
-Acepta:
+Accepts:
 
 - `application/json`
 - `multipart/form-data`
 
-Campos soportados:
+Supported fields:
 
-- `text` o `content`
+- `text` or `content`
 - `imageUrl`, `image_url`, `imageURL`, `imageLink`, `link`, `url`
 - `images`, `imageUrls`, `image_urls`
-- archivos de imagen en multipart
+- image files in multipart
 
-Ejemplo JSON:
+JSON example:
 
 ```json
 {
-  "text": "texto opcional",
+  "text": "optional text",
   "images": [
     "https://example.com/image1.png"
   ]
 }
 ```
 
-Respuesta:
+Response:
 
 ```json
 {
